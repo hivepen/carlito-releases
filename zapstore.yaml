@@ -1,2 +1,18 @@
 repository: https://github.com/hivepen/carlito-releases
 pubkey: npub1ehyv7pp2epfn0p9ss8luma5dp8st25hx5wns4fydv86vye8rwlss6z8pz8
+name: Carlito
+summary: Carlito es una suite de utilidades para servicios móviles en Cuba.
+description: |
+  Estar al día del vencimiento de tus planes con una notificación permanente ya es posible. Ver tus bonos, datos y saldo móvil actualizados en la pantalla principal y actualizarlos con sólo deslizar el dedo es cosa común ahora.
+
+  Pero lo que más aprovechan los usuarios de Carlito es usar la banca móvil rápido y seguro. Ver los mensajes de consultas integradas y últimas operaciones en una interfaz dedicada en lugar del texto plano del SMS.
+
+  No busca ser una alternativa a aplicaciones oficiales de pago y gestión de banca móvil completas. Pero sí ofrecerte las utilidades del día a día con rapidez, seguridad y de una forma amigable y moderna.
+
+  Carlito es un proyecto para todos y con la ayuda de todos. Tenlo junto a ti, día a día.
+website: https://carlito.hivepen.com
+tags: [cuba, banca, pagos, etecsa]
+# images: añadir cuando se elijan las capturas anonimizadas de Recursos/design
+# (copiarlas al repo, p. ej. en screenshots/, y listarlas aquí como ./screenshots/nombre.webp)
+release_source: https://github.com/hivepen/carlito-releases/releases/download/v0.63.0/carlito-0.63.0.apk
+metadata_sources: [github]
