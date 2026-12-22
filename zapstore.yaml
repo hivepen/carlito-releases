@@ -12,7 +12,10 @@ description: |
   Carlito es un proyecto para todos y con la ayuda de todos. Tenlo junto a ti, día a día.
 website: https://carlito.hivepen.com
 tags: [cuba, banca, pagos, etecsa]
-# images: añadir cuando se elijan las capturas anonimizadas de Recursos/design
-# (copiarlas al repo, p. ej. en screenshots/, y listarlas aquí como ./screenshots/nombre.webp)
-release_source: https://github.com/hivepen/carlito-releases/releases/download/v0.63.0/carlito-0.63.0.apk
+images:
+  - ./screenshots/v0.63.4/telephony-dashboard-v0.63.4.webp
+  - ./screenshots/v0.63.4/banking-v0.63.4.webp
+  - ./screenshots/v0.63.4/messages-v0.63.4.webp
+  - ./screenshots/v0.63.4/messages-pagoxmovil-v0.63.4.webp
+release_source: https://github.com/hivepen/carlito-releases/releases/download/v0.63.4/carlito-0.63.4.apk
 metadata_sources: [github]
