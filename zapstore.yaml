@@ -17,5 +17,5 @@ images:
   - ./screenshots/v0.63.4/banking-v0.63.4.webp
   - ./screenshots/v0.63.4/messages-v0.63.4.webp
   - ./screenshots/v0.63.4/messages-pagoxmovil-v0.63.4.webp
-release_source: https://github.com/hivepen/carlito-releases/releases/download/v0.63.4/carlito-0.63.4.apk
+release_source: https://github.com/hivepen/carlito-releases/releases/download/v0.63.5/carlito-0.63.5-universal-release.apk
 metadata_sources: [github]
